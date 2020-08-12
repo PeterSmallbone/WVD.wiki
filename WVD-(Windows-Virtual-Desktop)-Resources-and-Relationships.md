@@ -1,4 +1,4 @@
-_Please note that this page is for Windows Virtual Desktop (formerly Windows Virtual Desktop Spring Release) not Windows Virtual Desktop (classic) (formerly Windows Virtual Desktop Autumn Release)._
+_Please note that this page is for Windows Virtual Desktop (formerly Windows Virtual Desktop Spring Release) **not** Windows Virtual Desktop (classic) (formerly Windows Virtual Desktop Autumn Release)._
 
 WVD has lots of its own resource types such as host pools and workspaces and the logical relationships between them can vary. This page explains the main resource types that you might come across and how each relates to the others.
 
