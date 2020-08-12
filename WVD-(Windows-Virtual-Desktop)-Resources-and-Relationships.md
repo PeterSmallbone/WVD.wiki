@@ -24,4 +24,6 @@ If you prefer a table, here we are - the footnote references are the same as abo
 | Host pool | A group of identical session hosts that serve a common purpose | Contains one or more session hosts (5)<br>One or more application groups are assigned to it (6) |
 | Session host | A virtual machine that hosts published desktops and/or applications | Member of one and only one host pool |
 
+Many thanks to [Tom Hickling](https://github.com/TomHickling) for his great help with this.
+
 _I welcome any comments or suggestions - feel free to get in touch!_
