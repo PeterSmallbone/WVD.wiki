@@ -1,6 +1,6 @@
 Add text here
 
-![WVD Resources and Relationships](https://microsofteur-my.sharepoint.com/:i:/g/personal/pesmallb_microsoft_com/EX7Lj5-kTjJFhByBBXgdQqIBRMHjjgHEflV9dUAMWON1JQ?e=xXO9JR)
+![WVD Resources and Relationships](https://github.com/SuperFatterAgnus/WVD/blob/master/WVD%20Resources%20and%20Relationships.png)
 
 (1) An application group that contains a published desktop cannot contain any other published resources and is called a desktop application group<br>
 (2) In addition, application groups assigned to the same host pool must be members of the same workspace<br>
