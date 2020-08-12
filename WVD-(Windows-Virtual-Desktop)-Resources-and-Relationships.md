@@ -11,7 +11,7 @@ Add text here
 
 (1) An application group that contains a published desktop cannot contain any other published resources and is called a desktop application group<br>
 (2) In addition, application groups assigned to the same host pool must be members of the same workspace<br>
-(3) An application group can be assigned to users either directly or via Azure AD groups; it's possible to assign an application group to no users but then it cannot service any<br>
+(3) A user account can be assigned to an application group either directly or via an Azure AD group; it's possible to assign no users to an application group but then it cannot service any<br>
 (4) It's possible to have an empty workspace but it cannot service users<br>
 (5) It's possible to have an empty host pool but it cannot service users<br>
 (6) It's possible for a host pool not to have any application groups assigned to it but it cannot service users<br>
