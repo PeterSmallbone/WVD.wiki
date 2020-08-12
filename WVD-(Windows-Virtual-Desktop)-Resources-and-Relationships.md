@@ -1,4 +1,4 @@
-Welcome to the WVD wiki!
+Add text here
 
 | Resource | Purpose | Logical Relationships |
 | :-- | :-- | :-- |
