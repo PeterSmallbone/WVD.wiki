@@ -18,6 +18,7 @@ If you prefer a table, here we are - the footnote references are the same as abo
 | Resource | Purpose | Logical Relationships |
 | :-- | :-- | :-- |
 | Published desktop | A Windows desktop environment running on WVD session host(s) and delivered to users over the network | Member of one and only one application group (1) |
+| Published application | A Windows application running on WVD session host(s) and delivered to users over the network | Member of one and only one application group
 | Application group | A logical grouping of published applications or a published desktop | •	Contains a published desktop (1) or one or more published applications<br>•	Assigned to one and only one host pool (2)<br>•	Member of one and only one workspace (2)<br>•	One or more Azure AD user accounts and/or groups are assigned to it (3) |
 | Azure AD user account/group | Identifies the user(s) who is/are permitted to launch published desktops and/or applications | Assigned to one or more application groups (3) |
 | Workspace | A logical grouping of application groups | Contains one or more application groups (4) |
