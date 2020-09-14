@@ -4,7 +4,7 @@ _Here are the **top seven WVD resources** that you might not know about..._
 1. [WVD QuickStart](https://www.wvdquickstart.com/) - deploy a full WVD environment with the click of a button
 1. [WVD Admin Tool](https://blog.itprocloud.de/Windows-Virtual-Desktop-Admin/) - a free and comprehensive tool for administering your WVD environment
 1. [WVD Optimisation Tool](https://techcommunity.microsoft.com/t5/windows-virtual-desktop/windows-virtual-desktop-optimization-tool-now-available/m-p/1558614#M5056) - increase the user density of your WVD deployment and save money
-1. [Dean Cefola's WVD video series](https://www.youtube.com/playlist?list=PL-V4YVm6AmwXGvQ46W8mHkpvm6S5IIitK) - very comprehensive step-by-step guidance on nearly every aspect of WVD deployment and management
+1. [Dean Cefola's WVD video series](https://www.youtube.com/playlist?list=PL-V4YVm6AmwXGvQ46W8mHkpvm6S5IIitK) - a comprehensive step-by-step guidance on nearly every aspect of WVD deployment and management
 1. [WVD for the Enterprise](https://docs.microsoft.com/en-us/azure/architecture/example-scenario/wvd/windows-virtual-desktop) - Microsoft's official architectural guidance
 1. [FSLogix Disk Shrink](https://github.com/FSLogix/Invoke-FslShrinkDisk) - shrink a FSLogix Disk to its minimum possible size
 
