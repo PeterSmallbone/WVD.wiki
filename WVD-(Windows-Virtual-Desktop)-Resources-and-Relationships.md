@@ -22,7 +22,8 @@ If you prefer a table, here we are - the footnote references are the same as abo
 | Published application | A Windows application running on WVD session host(s) and delivered to users over the network | Member of one and only one application group
 | Application group | A logical grouping of published applications or a published desktop | •	Contains a published desktop (1) or one or more published applications<br>•	Assigned to one and only one host pool (2)<br>•	Member of one and only one workspace (2)<br>•	One or more Azure AD user accounts and/or groups are assigned to it (3) |
 | Azure AD user account/group | Identifies the user(s) who is/are permitted to launch published desktops and/or applications | •	Member of one and only one Azure Active Directory<br>•	Assigned to one or more application groups (3) |
-| Azure Active Directory | Identity provider of the Azure AD user account(s)/group(s) | •	Contains one or more Azure AD user accounts/groups<br>•	Syncs with (Azure) Active Directory Domain Services
+| Azure Active Directory | Identity provider of the Azure AD user accounts/groups | •	Contains one or more Azure AD user accounts/groups<br>•	Syncs with (Azure) Active Directory Domain Services
+| (Azure) Active Directory Domain Services (7) | Identity provider of the user accounts that log onto the session hosts; these are synced with equivalent accounts in Azure Active Directory | Syncs with Azure Active Directory
 | Workspace | A logical grouping of application groups | Contains one or more application groups (4) |
 | Host pool | A group of identical session hosts that serve a common purpose | •	Contains one or more session hosts (5)<br>•	One or more application groups are assigned to it (6) |
 | Session host | A virtual machine that hosts published desktops and/or applications | Member of one and only one host pool |
