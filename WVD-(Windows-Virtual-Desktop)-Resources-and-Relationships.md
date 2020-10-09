@@ -4,7 +4,7 @@ WVD has lots of its own resource types such as host pools and workspaces and the
 
 First we have a diagram - the numbers in brackets relate to the footnotes underneath:
 
-![WVD Resources and Relationships](https://github.com/SuperFatterAgnus/WVD/blob/master/WVD%20Resources%20and%20Relationships.png)
+![WVD Resources and Relationships](https://user-images.githubusercontent.com/62376764/95613948-a1ef8f80-0a5d-11eb-8ade-6839c9262963.png)
 
 (1) An application group that contains a published desktop cannot contain any other published resources and is called a desktop application group<br>
 (2) In addition, application groups assigned to the same host pool must be members of the same workspace<br>
