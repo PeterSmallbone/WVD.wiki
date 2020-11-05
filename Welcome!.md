@@ -7,4 +7,5 @@ Feel free to take a look at the articles - and please let me know what you think
 You can connect with me on here or on [LinkedIn](https://www.linkedin.com/in/petersmallbone/).
 
 Cheers
+
 Pete
