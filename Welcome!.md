@@ -1,6 +1,6 @@
 Thanks for dropping in!
 
-This is where I try to pay forward all of the great help I've received from others in the WVD community.
+This is where I try to pay forward all of the great help I've received from others in the WVD (Windows Virtual Desktop) community.
 
 Feel free to take a look at the articles - and please let me know what you think! --->
 
