@@ -12,7 +12,7 @@ First we have a diagram - the numbers in brackets relate to the footnotes undern
 (4) It's possible to have an empty workspace but it cannot service users<br>
 (5) It's possible to have an empty host pool but it cannot service users<br>
 (6) It's possible for a host pool not to have any application groups assigned to it but it cannot service users<br>
-(7) The domain can be either Active Directory Domain Services or Azure Active Directory Domain Services<br>
+(7) The domain can be either Active Directory Domain Services or _Azure_ Active Directory Domain Services<br>
 
 If you prefer a table, here we are - the footnote references are the same as above:
 
