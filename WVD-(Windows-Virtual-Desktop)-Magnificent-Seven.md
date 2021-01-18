@@ -15,3 +15,5 @@ _Some things to note about this list:_
 1. _This is **my opinion, not** an official Microsoft opinion. But by all means **let me know** whether you agree or disagree._
 1. _My intention is never to allow this list to grow beyond seven items, so you can think of it as a kind of **top seven chart**._
 1. _I will try to keep this list **up to date**, time permitting._
+
+Many thanks to [Tom Hickling](https://github.com/TomHickling) for his great help with this.
